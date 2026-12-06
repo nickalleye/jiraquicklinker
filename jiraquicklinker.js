@@ -181,7 +181,7 @@
 
         const input = document.createElement('input');
         input.type = 'text';
-        input.placeholder = 'MGS-168515';
+        input.placeholder = 'PROJECT-168515';
         input.style.cssText = 'flex: 1; padding: 6px 10px; border: 1px solid #DFE1E6; border-radius: 4px; font-size: 13px; outline: none;';
 
         const linkBtn = document.createElement('button');
